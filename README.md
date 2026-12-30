@@ -1,8 +1,8 @@
 # Animaciones de ejercicios
 
-318 animaciones de gimnasio de [open-exercises-3d](https://github.com/yupipi93/open-exercises-3d) 1.2.0
+322 animaciones de gimnasio de [open-exercises-3d](https://github.com/yupipi93/open-exercises-3d) 1.2.0
 (commit `2e71b32`), ampliadas de 320 a 640 px y con más fotogramas. Hay máquinas, poleas, Smith, barra,
-mancuernas y discos, además de dominadas y fondos.
+mancuernas y discos, y de peso corporal solo lo que se hace con aparatos, como dominadas y fondos.
 
 <p>
 <img src="images/wger-1801/animation.webp" alt="Sentadilla con barra" width="24%">
